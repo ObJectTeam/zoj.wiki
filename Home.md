@@ -1,3 +1,3 @@
 Welcome to the zoj wiki!
 
-Here is some Information about ZOJ.
+There is some Information about ZOJ in this wiki.
